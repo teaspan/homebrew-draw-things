@@ -17,7 +17,7 @@ brew reinstall teaspan/draw-things/draw-things-cli
 
 ### Base version
 
-The teaspan edition is currently rebased off the [Draw Things Community](https://github.com/drawthingsai/draw-things-community) git ref cb2d4c61d1, dated Tue Nov 24.
+The teaspan edition is currently rebased off the [Draw Things Community](https://github.com/drawthingsai/draw-things-community) git ref 91469a8945, dated Wed Dec 23.
 
 ### Improvements
 
